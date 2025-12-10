@@ -1,0 +1,1 @@
+ Calculate Mass## [](https://docs.blender.org/manual/en/latest/scene_layout/object/editing/rigid_body.html#calculate-mass "Permalink to this heading")

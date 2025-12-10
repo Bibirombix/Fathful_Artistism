@@ -1,0 +1,1 @@
+Image Editor[](https://docs.blender.org/manual/en/latest/editors/image/index.html#image-editor "Permalink to this heading") Буду разбираться, когда понадобится.
